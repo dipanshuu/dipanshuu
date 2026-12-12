@@ -6,7 +6,7 @@ I have 3+ years of experience building cloud systems that need to keep working w
 
 📍 Gurugram, India · [LinkedIn](https://linkedin.com/in/deepanshu-singh-in) · [Email](mailto:deepanshu24.singh@gmail.com)
 
-## 🤖 Featured AI project: Load Checker Bot
+## 🤖 Featured AI project: AeroLoad Bot
 
 A conversational bot that lets users ask about flight loads in plain English, with no forms or fixed commands.
 

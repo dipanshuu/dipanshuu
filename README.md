@@ -18,7 +18,7 @@ A conversational bot that lets users ask about flight loads in plain English, wi
 ```mermaid
 flowchart LR
     A[User question] --> B[Azure AI Language CLU]
-    B -->|intent and entities| C[Load Checker Bot]
+    B -->|intent and entities| C[AeroLoad Bot]
     C -->|API call| D[REST API on App Service]
     D -->|load, details, priority| C
     C --> E[Answer]

@@ -41,7 +41,6 @@ flowchart LR
 
 ## Selected work
 
-Built at Tata Consultancy Services for a UK-based international airline. The code is private.
 
 | Project | What I built | Tech |
 |---|---|---|

@@ -1,19 +1,26 @@
 # Hi, I’m Deepanshu 👋
 
-**Software Engineer building distributed, event-driven and workflow-orchestrated systems with .NET and Azure.**
+**Software Engineer | Distributed Systems · Workflow Orchestration · Event-Driven Architecture · .NET & Azure**
 
-I have 3+ years of experience designing cloud systems that need to keep working when things fail: durable workflows, retries, state management and observable integrations. I enjoy explaining how they work, through docs, diagrams and demos.
+I have 3+ years of experience building cloud systems that need to keep working when things fail: durable workflows, retries, state management and observable integrations. I also enjoy explaining how they work, through docs, diagrams and demos.
 
-📍 Gurugram, India
+📍 Gurugram, India · [LinkedIn](https://linkedin.com/in/deepanshu-singh-in) · [Email](mailto:deepanshu24.singh@gmail.com)
 
-## What I work on
+## Selected work
 
-- **Workflow orchestration:** Azure Durable Functions, CQRS, Polly resilience patterns
-- **Event-driven integration:** serverless pipelines connecting enterprise HR, operations and supply systems
-- **APIs and state:** ASP.NET Core, API Management, Cosmos DB, Redis, Azure SQL
-- **Conversational AI:** a natural-language bot (Azure AI Language) that calls backend APIs
+Built at Tata Consultancy Services for a UK-based international airline. The code is private.
 
-## A pattern I like
+| Project | What I built | Tech |
+|---|---|---|
+| HR workflow orchestration | 5 durable integrations for payroll and scheduling data, covering 600+ employees | Durable Functions, CQRS, Polly |
+| Serverless integration platform | 4 scheduled interfaces with encrypted file delivery and failure alerts | Azure Functions, Table Storage, Logic Apps |
+| Airport operations backend | APIs for near real-time flight data; one file transfer cut from a 4-hour SLA to under 15 minutes | ASP.NET, Cosmos DB, Redis |
+| Flight load chatbot | Natural-language requests connected to backend APIs | Azure AI Language (CLU) |
+| Secure APIs | Bag-drop validation (about 70% less manual intervention) and lounge access | .NET 6, API Management, Entra ID |
+| Supplier document validation | About 40% fewer reconciliation errors across 200+ POs a month | Azure Functions, XML |
+| Data platform migration | GraphQL middleware over a migrated passenger data application | Databricks, PostgreSQL, GraphQL |
+
+## How my workflows handle failure
 
 ```mermaid
 flowchart LR
@@ -25,23 +32,20 @@ flowchart LR
     B -. on failure .-> G[Retry and alert]
 ```
 
-## Some results from production work
+## Skills
 
-- Automated payroll and scheduling data for 600+ employees
-- Cut a file-transfer pipeline from a 4-hour SLA to under 15 minutes
-- Reduced manual staff intervention at bag drop by about 70%
+- **Languages:** C#, JavaScript, SQL, Python (basic)
+- **Frameworks:** .NET 8, ASP.NET Core, Entity Framework Core, React
+- **Azure:** Functions, Durable Functions, API Management, App Service, Logic Apps, Key Vault, Application Insights
+- **Data:** Cosmos DB, Redis, Azure SQL, PostgreSQL, Databricks
+- **Security:** OAuth2, OpenID Connect, JWT, Microsoft Entra ID
+- **Practices:** CI/CD with Azure DevOps, code reviews, API documentation with OpenAPI
 
-*This work was for a client, so the code is private.*
+## Publication and achievements
 
-## Tech
+- 📄 Co-inventor of **CONNECT-X**, a React placement preparation portal used by 1,500 students (patent application published in India, March 2025)
+- 🏆 InnoHacks Hackathon: top 30 of 300+ teams nationally, top 5 in the Web + AR category
 
-`C#` `.NET 8` `ASP.NET Core` `Azure Functions` `Durable Functions` `Logic Apps` `Cosmos DB` `Redis` `SQL Server` `PostgreSQL` `GraphQL` `React` `JavaScript` `Azure DevOps`
+## Education
 
-## Highlights
-
-- 📄 Co-inventor of **CONNECT-X**, a placement preparation portal used by 1,500 students (patent application published, India, 2025)
-- 🏆 InnoHacks Hackathon: top 30 of 300+ teams nationally
-
-## Connect
-
-[LinkedIn](https://linkedin.com/in/deepanshu-singh-in) · [Email](mailto:deepanshu24.singh@gmail.com)
+B.Tech in Computer Science & Engineering, KIET Group of Institutions (2019–2023)
